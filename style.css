@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    border: 0;
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    height: 70px;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+nav img{
+    width: 150px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    padding: 0;
+}
+
+nav ul li{
+    padding: 10px;
+}
+
+main{
+    padding-top: 70px;
+}
+
+main .main_dashboard img{
+    height: 400px;
+    width: 98%;
+    padding: 10px;
+}
+
+main .title{
+    height: 70px;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items : center;
+}
+
+main .title h1{
+    color: orangered;
+}
+
+main .categoryList{
+    /* height: 80vh; */
+    background-color: beige;
+    color: white;
+    margin: 20px 80px;
+    display: flex;
+    flex-wrap: wrap;
+    gap:30px
+    
+}
+
+main .categoryItem{
+    height: 240px;
+    width: 185px;
+    background-color: orangered;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+main .categoryItem  .categoryImage{
+    height: 156px;
+    width: 156px;
+}
+
+
+footer{
+    height: 200px;
+    background-color: darkgray;
+}
+
+
+/* products css */
+
+
+main .CategoryHeader
+{
+  height: 150px;
+}
+.CategoryHeader #CategoryTitle{
+    padding-left: 20px;
+}
+
+main .categoryMainBody{
+    display: flex;
+}
+
+main .categorySidePanel{
+    width: 17%;
+    background-color: aliceblue;
+    min-height: 60vh;
+    border:5cap;
+    display: flex;
+    flex-direction: column;
+}
+
+ .productsList{
+    width: 83%;
+    height: 60vh;
+    background-color: yellow;
+}
