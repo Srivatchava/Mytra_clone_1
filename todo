@@ -1,0 +1,26 @@
+<!-- design 
+nav bar 
+image of myntra 
+shop by category  -->
+    image and text , clickable and navigates to the category page
+category page(filter space and [products]) with image price and wishlist and buy
+
+bottom with copy right stuff
+
+
+//need to use the paras for the following feature
+//add the category data and based on the avaible data , items should load into the container , instead of static
+
+
+//add the wishlist option and show wishlist on top with number
+//create the only single product buy option 
+
+
+//create the category data 
+//create the url passing category
+//filtering and dynamically loading each packet into the website
+
+
+html page 
+css
+js 

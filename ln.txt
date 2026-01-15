@@ -1,0 +1,3 @@
+understand the diff between sticky and fixed and other postions 
+
+justify-content: center; vs align-items : center; vs align-content : cent

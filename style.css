@@ -59,11 +59,19 @@ main .categoryList{
     gap:30px
     
 }
+.categoryButton{
+    text-decoration: none;
+    color: inherit;
+}
 
 main .categoryItem{
     height: 240px;
     width: 185px;
     background-color: orangered;
+    
+}
+
+.categoryItem .categoryContent{
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -87,7 +95,7 @@ footer{
 
 main .CategoryHeader
 {
-  height: 150px;
+  height: 100px;
 }
 .CategoryHeader #CategoryTitle{
     padding-left: 20px;
@@ -99,15 +107,35 @@ main .categoryMainBody{
 
 main .categorySidePanel{
     width: 17%;
-    background-color: aliceblue;
-    min-height: 60vh;
-    border:5cap;
+    /* background-color: aliceblue; */
+    min-height: 70vh;
     display: flex;
     flex-direction: column;
+    border: 1px solid  rgb(241, 240, 240);
 }
 
- .productsList{
+.productsList{
     width: 83%;
-    height: 60vh;
-    background-color: yellow;
+    min-height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    column-gap:100px;
+    background-color: rgb(241, 240, 240);
 }
+
+.productItem {
+    height: 350px;
+    width: 220px;
+    
+}
+
+.productItem img{
+    height: 270px;
+    width: 200px;
+}
+
+.productItem .productText{
+    padding: 0 20px;
+}
+
